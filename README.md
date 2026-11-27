@@ -61,6 +61,7 @@ const mayur = {
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
 ![Vite](https://img.shields.io/badge/Vite-111827?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Framer Motion](https://img.shields.io/badge/Framer%20Motion-111827?style=for-the-badge&logo=framer&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-111827?style=for-the-badge&logo=greensock&logoColor=88CE02)
 
 ### Backend
@@ -207,7 +208,20 @@ const mayur = {
 				<li>Modern routing architecture</li>
 			</ul>
 		</td>
-		<td width="50%"></td>
+		<td width="50%">
+			<h3>Zeroed</h3>
+			<p>Human sensory calibration benchmark. Five-round games that test pitch memory, color recall, and your internal clock.</p>
+			<p><b>Stack:</b> React, TypeScript, Vite, Tailwind, Framer Motion</p>
+			<ul>
+				<li>Web Audio pitch recall, HSB color recall, hold-to-time clock test</li>
+				<li>Daily benchmark with date-seeded targets, no backend</li>
+				<li>Gentle, Balanced, and Strict scoring stages</li>
+			</ul>
+			<p>
+				<a href="https://zeroed-psi.vercel.app">Live demo</a> &middot;
+				<a href="https://github.com/mayurbagade456/zeroed">Source</a>
+			</p>
+		</td>
 	</tr>
 </table>
 

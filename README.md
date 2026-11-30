@@ -99,11 +99,27 @@ const mayur = {
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2600&pause=900&color=00FFA3&center=true&vCenter=true&width=850&lines=Dockerfile+audits+that+gate+your+pipeline;AI+interviews+that+talk+back;Resume+analysis+with+real+signals;Video+SaaS+with+cloud+delivery;Dashboards+that+think+with+Gemini" alt="Animated featured builds ticker" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=20&duration=2600&pause=900&color=00FFA3&center=true&vCenter=true&width=850&lines=Dockerfile+audits+that+gate+your+pipeline;Container+vulnerabilities+in+one+dashboard;AI+interviews+that+talk+back;Resume+analysis+with+real+signals;Video+SaaS+with+cloud+delivery;Dashboards+that+think+with+Gemini" alt="Animated featured builds ticker" width="100%" />
 
 </div>
 
 <table>
+	<tr>
+		<td colspan="2">
+			<img src="./assets/sentinel-banner.png" alt="Sentinel container security dashboard" width="100%" />
+			<h3>Sentinel</h3>
+			<p>Container security and vulnerability management dashboard. Scans are simulated, using Trivy-style reports.</p>
+			<p><b>Stack:</b> React, Vite, Tailwind, Node.js, Express, MongoDB</p>
+			<ul>
+				<li>Image inventory with severity breakdowns and a compliance score</li>
+				<li>Searchable CVE findings with Open and Fixed history</li>
+				<li>Transactional scan ingestion, with pastel light and dark themes</li>
+			</ul>
+			<p>
+				<a href="https://github.com/mayurbagade456/sentinel">Source</a>
+			</p>
+		</td>
+	</tr>
 	<tr>
 		<td width="50%">
 			<h3>KONTROL</h3>
@@ -293,6 +309,7 @@ mindmap
 			Voice Agents
 		Developer Tooling
 			KONTROL
+			Sentinel
 			Docker security
 			GitHub Actions
 			SARIF reporting

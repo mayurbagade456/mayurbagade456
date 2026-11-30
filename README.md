@@ -105,22 +105,6 @@ const mayur = {
 
 <table>
 	<tr>
-		<td colspan="2">
-			<img src="./assets/sentinel-banner.png" alt="Sentinel container security dashboard" width="100%" />
-			<h3>Sentinel</h3>
-			<p>Container security and vulnerability management dashboard. Scans are simulated, using Trivy-style reports.</p>
-			<p><b>Stack:</b> React, Vite, Tailwind, Node.js, Express, MongoDB</p>
-			<ul>
-				<li>Image inventory with severity breakdowns and a compliance score</li>
-				<li>Searchable CVE findings with Open and Fixed history</li>
-				<li>Transactional scan ingestion, with pastel light and dark themes</li>
-			</ul>
-			<p>
-				<a href="https://github.com/mayurbagade456/sentinel">Source</a>
-			</p>
-		</td>
-	</tr>
-	<tr>
 		<td width="50%">
 			<h3>KONTROL</h3>
 			<p>Open-source Dockerfile security audit. Dashboard, CLI, HTTP API, and GitHub Action on one shared rule engine.</p>
@@ -238,6 +222,22 @@ const mayur = {
 				<a href="https://github.com/mayurbagade456/zeroed">Source</a>
 			</p>
 		</td>
+	</tr>
+	<tr>
+		<td width="50%">
+			<h3>Sentinel</h3>
+			<p>Container security and vulnerability management dashboard. Scans are simulated, using Trivy-style reports.</p>
+			<p><b>Stack:</b> React, Vite, Tailwind, Node.js, Express, MongoDB</p>
+			<ul>
+				<li>Image inventory with severity breakdowns and a compliance score</li>
+				<li>Searchable CVE findings with Open and Fixed history</li>
+				<li>Transactional scan ingestion, light and dark themes</li>
+			</ul>
+			<p>
+				<a href="https://github.com/mayurbagade456/sentinel">Source</a>
+			</p>
+		</td>
+		<td width="50%"></td>
 	</tr>
 </table>
 
